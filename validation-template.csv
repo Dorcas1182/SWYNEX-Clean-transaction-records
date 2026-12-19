@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"The valid sales record is accepted, and its cleaned values are retained.",observed,PASS ,Screenshot of a valid record in Cleaned_Data.
+T02,Missing or empty input,"The missing unit prices are identified and flagged, not replaced with invented values.",observed,PASS,Screenshot showing missing-price records.
+T03,Constraint violation,Invalid dates and duplicate order IDs are identified and handled according to the cleaning rules,observed,PASS,Screenshot of date-status and duplicate checks.
